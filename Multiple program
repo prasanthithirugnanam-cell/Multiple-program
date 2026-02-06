@@ -1,0 +1,26 @@
+class Person {
+    void showPerson() {
+        System.out.println("I am a Person");
+    }
+}
+
+class Student extends Person {
+    void showStudent() {
+        System.out.println("I am a Student");
+    }
+}
+
+class GraduateStudent extends Student {
+    void showGraduate() {
+        System.out.println("I am a Graduate Student");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        GraduateStudent g = new GraduateStudent();
+        g.showPerson();
+        g.showStudent();
+        g.showGraduate();
+    }
+}
